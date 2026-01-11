@@ -1,0 +1,13 @@
+description = "Execute a chemistry formula calculation (e.g., brownian_motion)"
+
+[prompt]
+text = """
+Execute a chemistry formula from the science-skills extension.
+
+Available formulas:
+- brownian_motion: Calculate Einstein's Brownian Motion (D × t)
+  Arguments: t (time in s), T (temperature in K), eta (viscosity in Pa·s), r (radius in m)
+  Example: python skills/chemistry/scripts/formulas.py brownian_motion 10 298 0.001 0.000001
+
+Please specify which formula to run and with what arguments.
+"""

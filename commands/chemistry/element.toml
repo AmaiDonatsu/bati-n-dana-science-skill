@@ -1,0 +1,11 @@
+description = "Get detailed information about a chemical element"
+
+[prompt]
+text = """
+Provide detailed information about a chemical element from the science-skills extension.
+
+Check the elements database in skills/chemistry/subtopics/elements/ for available elements.
+Include: atomic properties, electron configuration, uses, and any available engineering or guide information.
+
+Ask the user which element they want to learn about if not specified.
+"""

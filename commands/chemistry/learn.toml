@@ -1,0 +1,13 @@
+description = "Learn about chemistry topics from the science-skills extension"
+
+[prompt]
+text = """
+Help the user learn about chemistry using the resources from the science-skills extension.
+
+Available resources:
+- Atom Level 1: Foundations of atomic theory, from Democritus to Einstein
+- Elements database: Detailed information about chemical elements (Hydrogen, Helium, etc.)
+
+Read the relevant subtopic files in skills/chemistry/subtopics/ to provide educational content.
+Use a technical-philosophical approach as defined in the skill.
+"""
